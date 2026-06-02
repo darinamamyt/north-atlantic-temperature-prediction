@@ -1,0 +1,21 @@
+name: north-atlantic-ocean-temperature
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - matplotlib
+  - xarray
+  - netcdf4
+  - scipy
+  - scikit-learn
+  - pytorch
+  - torchvision
+  - jupyterlab
+  - pip
+  - pip:
+      - diffusers
+      - transformers
+      - accelerate
+      - h5netcdf

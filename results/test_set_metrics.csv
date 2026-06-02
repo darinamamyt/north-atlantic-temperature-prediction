@@ -1,0 +1,10 @@
+model,task,normalized_rmse,denormalized_rmse,unit,source_note
+CNN,Temp -> Temp,0.6560,0.9602,degC,Report Table 9
+CNN,Vel -> Vel,2.0288,0.2502,m/s,Report Table 9
+CNN,Temp + Vel -> Temp,0.6296,0.9215,degC,Report Table 9
+LSTM,Temp -> Temp,0.6685,0.9784,degC,Report Table 10
+LSTM,Vel -> Vel,2.1936,0.2705,m/s,Report Table 10
+LSTM,Temp + Vel -> Temp,0.6700,0.9807,degC,Report Table 10
+Diffusion,Temp -> Temp,4.7905,,,Report Table 11
+Diffusion,Vel -> Vel,3.0574,,,Report Table 11
+Diffusion,Temp + Vel -> Temp,4.02,,,Report Table 11

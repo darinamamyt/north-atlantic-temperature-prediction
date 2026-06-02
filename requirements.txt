@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+xarray
+netCDF4
+h5netcdf
+scipy
+scikit-learn
+torch
+torchvision
+diffusers
+transformers
+accelerate
+jupyter
+openpyxl

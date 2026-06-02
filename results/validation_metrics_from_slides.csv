@@ -1,0 +1,8 @@
+model,task,best_validation_rmse,epoch,early_stop_epoch,source_note
+CNN,Temp -> Temp,0.1804,98,no early stop,Slides p.14
+CNN,Vel -> Vel,0.8651,46,76,Slides p.14
+CNN,Temp + Vel -> Temp,0.1743,49,79,Slides p.16
+LSTM,Temp -> Temp,0.1969,53,83,Slides p.19
+LSTM,Vel -> Vel,1.1540,6,36,Slides p.19
+LSTM,Temp + Vel -> Temp,0.2087,,44,Slides p.20
+Diffusion,Temp -> Temp,0.632,,,Slides p.23

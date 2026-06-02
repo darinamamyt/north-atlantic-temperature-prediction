@@ -1,0 +1,8 @@
+model,task,best_configuration,validation_or_search_metric,source_note
+CNN,Temp -> Temp,"4 conv layers, hidden size 32, lr=1e-4",search RMSE 0.2475,Report p.10
+CNN,Vel -> Vel,"4 conv layers, hidden size 16, lr=1e-4, div penalty=1e-2",search RMSE 1.1127,Report p.12-13
+CNN,Temp + Vel -> Temp,"4 conv layers, hidden size 48, lr=1e-4",search RMSE 0.2295,Report p.14
+LSTM,Temp -> Temp,"2 layers, hidden size 32, lr=1e-3",search RMSE 0.2168,Report p.14-15
+LSTM,Vel -> Vel,"1 layer, hidden size 64, lr=1e-3, div penalty=1e-3",search RMSE 1.2524,Report p.16
+LSTM,Temp + Vel -> Temp,"1 layer, hidden size 48, lr=1e-3",search RMSE 0.2581,Report p.17
+Diffusion,Temp -> Temp,"UNet block widths (64,128,128), DDPMScheduler, linear beta, lr=3e-4, dropout=0.05",manual search,Report Table 8
